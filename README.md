@@ -14,6 +14,30 @@ This project was developed as part of an academic study project. Its primary goa
 
 By combining mobile accessibility with the opn.vote framework, the project investigates how participation in digital democratic processes can be made simpler and more user-friendly.
 
+## Structure
+
+```text
+.
+├── opn-vote-mobile/
+│   ├── opn-vote-mobile/
+│   │   └── src/
+│   │       ├── assets/        # Static assets
+│   │       ├── css/           # Stylesheets
+│   │       └── js/            # JavaScript files
+│   │
+│   └── src/
+│       ├── app/               # Application modules and components
+│       ├── assets/            # Application assets
+│       ├── environment/       # Environment configuration
+│       └── themes/            # UI themes and styling
+│
+├── jwt-server/                # JWT authentication server
+├── package.json
+├── package-lock.json
+├── LICENSE
+└── .gitignore
+```
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
