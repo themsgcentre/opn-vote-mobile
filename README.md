@@ -1,6 +1,6 @@
 # OPN Vote Mobile
 
-A mobile application for [opn.vote](https://www.opn.vote/), a blockchain-based e-voting framework.
+A mobile application for opn.vote, a blockchain-based e-voting framework.
 
 ## Overview
 
